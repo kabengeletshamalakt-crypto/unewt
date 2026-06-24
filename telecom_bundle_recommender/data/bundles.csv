@@ -1,0 +1,88 @@
+id,name,voice_minutes,sms_count,data_mb,price,currency,validity_days,provider,description,category,popularity_score
+1,Free 2h 100Mo,120,0,102,2.99,EUR,30,Free,"Forfait d'urgence : 2h d'appels, 100 Mo de data. Idéal pour un téléphone de secours.",basic,0.45
+2,Free Série Limitée 20Go,120,0,20480,4.99,EUR,30,Free,Offre promo limitée : 2h d'appels et 20 Go de data 4G/5G. Sans engagement.,basic,0.78
+3,Free 5h 50Go,300,0,51200,12.99,EUR,30,Free,"Forfait populaire : 5h d'appels, 50 Go 5G. Le meilleur rapport qualité-prix de Free.",standard,0.82
+4,Orange Mini 2h,120,500,102,6.99,EUR,30,Orange,"Forfait réduit Orange : 2h d'appels, SMS illimités, data réservée aux urgences.",basic,0.35
+5,Orange Go 30Go,500,500,30720,14.99,EUR,30,Orange,"Forfait Go : 8h d'appels, SMS illimités, 30 Go 5G. Parfait pour les petits utilisateurs.",standard,0.62
+6,Orange 70Go,100000,100000,71680,19.99,EUR,30,Orange,Forfait illimité avec 70 Go de data 5G. Inclus les appels depuis l'Europe.,standard,0.74
+7,Orange 120Go,100000,100000,122880,24.99,EUR,30,Orange,"Forfait 5G avec 120 Go, appels/SMS illimités et 10 Go roaming Europe inclus.",premium,0.88
+8,Orange 200Go,100000,100000,204800,34.99,EUR,30,Orange,"Forfait premium 5G : 200 Go data, appels illimités, roaming 20 Go, Orange Bank offerte.",premium,0.71
+9,Orange Pro 250Go,100000,100000,256000,49.99,EUR,30,Orange,"Solution professionnelle : 250 Go 5G, support prioritaire, VPN business, box 4G de secours.",premium,0.57
+10,Orange Ultimate 500Go,100000,100000,512000,59.99,EUR,30,Orange,"L'offre ultime Orange : 500 Go 5G, data illimitée le week-end, services premium inclus.",premium,0.43
+11,SFR Starter 2h 10Go,120,0,10240,4.99,EUR,30,SFR,Forfait SFR entrée de gamme : 2h d'appels et 10 Go de data 4G.,basic,0.38
+12,SFR Essentiel 70Go,100000,100000,71680,17.99,EUR,30,SFR,Forfait SFR illimité avec 70 Go 5G. Inclus SFR Cloud 50 Go.,standard,0.55
+13,SFR Power 100Go,100000,100000,102400,22.99,EUR,30,SFR,"Forfait Power SFR : 100 Go 5G, SFR Cloud, SFR Play inclus.",premium,0.69
+14,SFR Power+ 150Go,100000,100000,153600,29.99,EUR,30,SFR,"Forfait SFR premium : 150 Go 5G, SFR Cloud 200 Go, SFR Play, Prime Video 6 mois.",premium,0.66
+15,SFR Ultra 250Go,100000,100000,256000,39.99,EUR,30,SFR,"L'excellence SFR : 250 Go 5G, data illimitée sur réseau fixe SFR, box priorités.",premium,0.77
+16,SFR Ultra+ 350Go,100000,100000,358400,44.99,EUR,30,SFR,"Forfait haut de gamme : 350 Go 5G, data illimitée nocturne, gaming prioritaire.",premium,0.52
+17,B&You 5Go,100000,100000,5120,6.99,EUR,30,Bouygues,"Forfait sans engagement : appels/SMS illimités, 5 Go de data. Le minimum vital.",basic,0.48
+18,B&You 30Go,100000,100000,30720,11.99,EUR,30,Bouygues,"Forfait B&You populaire : illimité avec 30 Go. Sans engagement, sans surpris.",standard,0.76
+19,B&You 70Go,100000,100000,71680,15.99,EUR,30,Bouygues,Forfait B&You 70 Go 5G : le juste milieu pour les utilisateurs modérés.,standard,0.68
+20,B&You 100Go,100000,100000,102400,19.99,EUR,30,Bouygues,"Forfait B&You 100 Go 5G : illimité, sans engagement. Le choix des millennials.",standard,0.81
+21,B&You 130Go,100000,100000,133120,24.99,EUR,30,Bouygues,Forfait B&You 130 Go 5G : data généreuse pour les amateurs de streaming.,premium,0.58
+22,B&You Série Spéciale 200Go,100000,100000,204800,17.99,EUR,30,Bouygues,"Offre exclusive en ligne : 200 Go 5G pour seulement 17,99 €/mois. Sans engagement !",premium,0.92
+23,Sensation 150Go + Box,100000,100000,153600,29.99,EUR,30,Bouygues,Pack Sensation : 150 Go 5G + réduction box Internet Bouygues. La meilleure combinaison.,premium,0.87
+24,Sensation 200Go + Box,100000,100000,204800,39.99,EUR,30,Bouygues,Pack Sensation premium : 200 Go 5G + Bbox must + TV by Canal inclus.,premium,0.79
+25,Sensation 300Go Ultime,100000,100000,307200,49.99,EUR,30,Bouygues,"Forfait ultime Bouygues : 300 Go 5G, data illimitée sur Bbox, avantages famille.",premium,0.64
+26,Sosh 5Go,100000,100000,5120,4.99,EUR,30,Sosh,"Forfait Sosh light : appels illimités, 5 Go de data. Sans engagement.",basic,0.42
+27,Sosh 20Go,100000,100000,20480,9.99,EUR,30,Sosh,"Forfait Sosh : appels illimités, 20 Go. Le tarif le plus accessible chez Sosh.",standard,0.52
+28,Sosh 60Go,100000,100000,61440,14.99,EUR,30,Sosh,Forfait Sosh 60 Go 5G : le milieu de gamme parfait. Sans engagement.,standard,0.71
+29,Sosh 100Go,100000,100000,102400,19.99,EUR,30,Sosh,Forfait Sosh 100 Go 5G : le préféré des clients Sosh. Sans engagement.,standard,0.83
+30,Sosh 150Go,100000,100000,153600,24.99,EUR,30,Sosh,"Forfait Sosh premium : 150 Go 5G. Data généreuse, toujours sans engagement.",premium,0.61
+31,Sosh 200Go,100000,100000,204800,29.99,EUR,30,Sosh,"Le nouveau Sosh 200 Go 5G : data illimitée les week-ends, sans engagement.",premium,0.74
+32,RED 1Go,100000,100000,1024,3.0,EUR,30,RED,"Forfait RED minimum : appels illimités, 1 Go de data. Pour les connectés en WiFi.",basic,0.33
+33,RED 5Go,100000,100000,5120,5.0,EUR,30,RED,"Forfait RED : illimité avec 5 Go. Sans engagement, prix fixe à vie.",basic,0.55
+34,RED 20Go,100000,100000,20480,7.0,EUR,30,RED,"Forfait RED 20 Go : illimité, sans engagement. Le prix le plus bas du marché.",standard,0.62
+35,RED 30Go,100000,100000,30720,8.0,EUR,30,RED,Forfait RED : illimité avec 30 Go de data 4G/5G. Sans engagement.,standard,0.58
+36,RED 70Go,100000,100000,71680,11.0,EUR,30,RED,"Forfait RED 70 Go : illimité, sans engagement. Le champion du rapport qualité-prix.",standard,0.85
+37,RED 100Go,100000,100000,102400,13.0,EUR,30,RED,"Forfait RED 100 Go 5G : illimité, sans engagement. Prix bloqué à vie.",standard,0.91
+38,RED 150Go,100000,100000,153600,15.0,EUR,30,RED,"Forfait RED 150 Go 5G : illimité, sans engagement. Le meilleur du marché.",premium,0.88
+39,RED 200Go,100000,100000,204800,17.0,EUR,30,RED,"Forfait RED 200 Go 5G : data généreuse, illimité, sans engagement.",premium,0.82
+40,Prixtel 20Go adaptable,100000,100000,20480,4.99,EUR,30,Prixtel,"Forfait ajustable : vous payez selon votre conso réelle, jusqu'à 20 Go max.",basic,0.51
+41,Prixtel 50Go adaptable,100000,100000,51200,6.99,EUR,30,Prixtel,"Forfait ajustable Prixtel : 50 Go max, vous ne payez que ce que vous consommez.",standard,0.77
+42,Prixtel 90Go adaptable,100000,100000,92160,8.99,EUR,30,Prixtel,Forfait ajustable : 90 Go max. Prixtel ajuste votre facture chaque mois.,standard,0.69
+43,Prixtel 130Go adaptable,100000,100000,133120,10.99,EUR,30,Prixtel,Forfait ajustable : 130 Go max. Le prix le plus juste du marché.,premium,0.94
+44,Prixtel 200Go adaptable,100000,100000,204800,12.99,EUR,30,Prixtel,Forfait ajustable premium : 200 Go max pour un prix imbattable.,premium,0.72
+45,Prixtel 300Go adaptable,100000,100000,307200,15.99,EUR,30,Prixtel,Forfait ajustable ultime : 300 Go max. Le meilleur rapport qualité-prix du marché.,premium,0.68
+46,NRJ 1Go,100000,100000,1024,3.99,EUR,30,NRJ Mobile,"Forfait NRJ mini : appels illimités, 1 Go de data. Le prix le plus bas.",basic,0.41
+47,NRJ 20Go,100000,100000,20480,5.99,EUR,30,NRJ Mobile,"Forfait NRJ : appels illimités, 20 Go de data 4G/5G. Sans engagement.",standard,0.66
+48,NRJ 50Go,100000,100000,51200,7.99,EUR,30,NRJ Mobile,"Forfait NRJ : appels illimités, 50 Go de data. Le milieu de gamme populaire.",standard,0.84
+49,NRJ 100Go,100000,100000,102400,9.99,EUR,30,NRJ Mobile,"Forfait NRJ 100 Go : illimité pour seulement 9,99 €/mois. Le moins cher du marché !",standard,0.90
+50,NRJ 150Go,100000,100000,153600,12.99,EUR,30,NRJ Mobile,Forfait NRJ 150 Go 5G : data généreuse à prix mini. Sans engagement.,premium,0.86
+51,NRJ 200Go,100000,100000,204800,14.99,EUR,30,NRJ Mobile,Forfait NRJ 200 Go 5G : le plus gros forfait NRJ à prix cassé.,premium,0.71
+52,La Poste 2h 100Mo,120,0,102,3.99,EUR,30,La Poste Mobile,Forfait La Poste Mobile basique : 2h d'appels et 100 Mo d'internet.,basic,0.38
+53,La Poste 5Go,100000,100000,5120,5.99,EUR,30,La Poste Mobile,"Forfait La Poste : appels illimités, 5 Go de data.",basic,0.46
+54,La Poste 20Go,100000,100000,20480,7.99,EUR,30,La Poste Mobile,Forfait La Poste Mobile : illimité avec 20 Go. Prix sénior.,standard,0.53
+55,La Poste 50Go,100000,100000,51200,9.99,EUR,30,La Poste Mobile,Forfait La Poste : illimité avec 50 Go. Simplicité et économie.,standard,0.67
+56,La Poste 100Go,100000,100000,102400,14.99,EUR,30,La Poste Mobile,"Forfait La Poste 100 Go 5G : illimité, roaming Europe inclus.",standard,0.80
+57,La Poste 150Go,100000,100000,153600,19.99,EUR,30,La Poste Mobile,"Forfait La Poste premium : 150 Go 5G, service client prioritaire.",premium,0.75
+58,Syma 2h 100Mo,120,0,102,2.99,EUR,30,Syma,"Forfait Syma d'entrée : 2h d'appels, 100 Mo. Le plus économique.",basic,0.49
+59,Syma 5Go,100000,100000,5120,3.99,EUR,30,Syma,"Forfait Syma : appels illimités, 5 Go de data.",basic,0.55
+60,Syma 20Go,100000,100000,20480,5.99,EUR,30,Syma,Forfait Syma : illimité avec 20 Go de data.,standard,0.59
+61,Syma 50Go,100000,100000,51200,7.99,EUR,30,Syma,Forfait Syma : illimité avec 50 Go. Le juste prix.,standard,0.72
+62,Syma 100Go,100000,100000,102400,9.99,EUR,30,Syma,Forfait Syma 100 Go : illimité pour moins de 10 €. Le champion du prix !,standard,0.87
+63,Syma 130Go,100000,100000,133120,11.99,EUR,30,Syma,"Forfait Syma 130 Go 5G : data généreuse, prix mini.",premium,0.63
+64,Syma 200Go,100000,100000,204800,14.99,EUR,30,Syma,"Forfait Syma 200 Go 5G : le plus gros forfait Syma, prix imbattable.",premium,0.58
+65,Coriolis 2h,120,0,102,2.49,EUR,30,Coriolis,"Forfait Coriolis : 2h d'appels, pas de data. L'essentiel pour moins de 3 €.",basic,0.31
+66,Coriolis 5Go,100000,100000,5120,4.49,EUR,30,Coriolis,"Forfait Coriolis : appels illimités, 5 Go de data. Prix sénior garanti.",basic,0.44
+67,Coriolis 50Go,100000,100000,51200,6.49,EUR,30,Coriolis,Forfait Coriolis : illimité avec 50 Go. Le meilleur rapport qualité-prix alternatif.,standard,0.56
+68,Coriolis 100Go,100000,100000,102400,8.49,EUR,30,Coriolis,"Forfait Coriolis 100 Go : illimité pour seulement 8,49 €/mois.",standard,0.61
+69,YouPrice 10Go,100000,100000,10240,3.99,EUR,30,YouPrice,Forfait YouPrice : illimité avec 10 Go de data. Prix réduit à vie.,basic,0.47
+70,YouPrice 50Go,100000,100000,51200,5.99,EUR,30,YouPrice,Forfait YouPrice : illimité avec 50 Go. Le meilleur prix du marché.,standard,0.73
+71,YouPrice 100Go,100000,100000,102400,7.99,EUR,30,YouPrice,"Forfait YouPrice 100 Go : illimité, sans engagement. Prix réduit à vie.",standard,0.79
+72,YouPrice 150Go,100000,100000,153600,9.99,EUR,30,YouPrice,"Forfait YouPrice 150 Go 5G : illimité, sans engagement. Le moins cher du marché !",premium,0.85
+73,YouPrice 250Go,100000,100000,256000,12.99,EUR,30,YouPrice,Forfait YouPrice 250 Go 5G : data massive à prix cassé.,premium,0.69
+74,Free illimité 210Go,100000,100000,215040,19.99,EUR,30,Free,Le forfait iconique Free : appels/SMS/data illimités avec 210 Go 5G.,unlimited,0.95
+75,Free illimité 1To,100000,100000,1048576,69.99,EUR,30,Free,"Free Ultimate : 1 To de data 5G, appels/SMS illimités, roaming monde entier.",unlimited,0.62
+76,Free Série Spéciale Étudiant 100Go,100000,100000,102400,9.99,EUR,30,Free,"Offre étudiante Free : 100 Go 5G pour 9,99 €/mois. Vite, stock limité !",standard,0.89
+77,RED Étudiant 100Go,100000,100000,102400,10.0,EUR,30,RED,"Offre étudiante RED : 100 Go 5G pour 10 €/mois. Sans engagement, prix fixe.",standard,0.76
+78,Sosh Étudiant 80Go,100000,100000,81920,11.99,EUR,30,Sosh,"Forfait étudiant Sosh : 80 Go 5G pour 11,99 €/mois. Sans engagement.",standard,0.72
+79,Orange Sénior 2h,120,500,102,4.99,EUR,30,Orange,"Forfait senior Orange : 2h d'appels, SMS illimités, pas de data. Assistance incluse.",basic,0.40
+80,La Poste Sénior 2h 5Go,120,1000,5120,5.99,EUR,30,La Poste Mobile,"Forfait senior : 2h d'appels, SMS illimités, 5 Go de data. Service client dédié.",basic,0.50
+81,Coriolis Sénior 2h,120,0,102,1.99,EUR,30,Coriolis,"Forfait senior Coriolis : 2h d'appels pour seulement 1,99 €/mois. Le moins cher !",basic,0.35
+82,Free Data 50Go,0,0,51200,7.99,EUR,30,Free,Forfait data uniquement : 50 Go de data 4G/5G. Pour tablette ou clé 4G.,basic,0.43
+83,Orange Data 80Go,0,0,81920,14.99,EUR,30,Orange,Forfait data Orange : 80 Go de data 5G pour tablette ou modem nomade.,standard,0.37
+84,B&You Data 100Go,0,0,102400,9.99,EUR,30,Bouygues,"Forfait data B&You : 100 Go de data 5G. Pour tablette, sans engagement.",standard,0.48
+85,Orange Pro 100Go,100000,100000,102400,34.99,EUR,30,Orange,"Solution pro Orange : 100 Go 5G, numéro pro dédié, support 24/7.",premium,0.53
+86,SFR Business 150Go,100000,100000,153600,32.99,EUR,30,SFR,"Forfait SFR Business : 150 Go 5G, SFR Cloud Pro, gestion flotte.",premium,0.46
+87,Bouygues Pro 200Go,100000,100000,204800,39.99,EUR,30,Bouygues,"Solution pro Bouygues : 200 Go 5G, box 4G pro, support dédié.",premium,0.41
